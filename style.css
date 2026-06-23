@@ -1,0 +1,23 @@
+.darkMode {
+  background-color: black;
+  color: white;
+  transition: 1s all;
+}
+
+.lightMode {
+  background-color: white;
+  color: black;
+  transition: 1s all;
+}
+
+.lessThanFour {
+  border: solid 1px black;
+}
+
+.fourOrMore {
+  border: solid 1px red;
+}
+
+form {
+  border: solid 2px blue;
+}
